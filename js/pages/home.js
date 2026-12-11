@@ -5,11 +5,11 @@ import { h } from "../utils/dom.js";
 import { hero } from "../components/hero.js";
 import { about, experience, skills, credentials, sectionHead } from "../components/sections.js";
 import { projectCard, postCard } from "../components/cards.js";
-import { projects } from "../data/projects.js";
+import { loadContent } from "../utils/content.js";
 import { fetchPostIndex } from "../utils/posts.js";
 
 /** Featured projects teaser. */
-function featuredProjects() {
+function featuredProjects(projects) {
   const featured = projects.filter((p) => p.featured).slice(0, 2);
   return h(
     "section",
@@ -46,6 +46,8 @@ async function latestPosts() {
 }
 
 export async function homePage() {
-  const view = h("div", {}, hero(), about(), experience(), featuredProjects(), skills(), await latestPosts(), credentials());
-  return { title: "Rajesh Rai — Tech Enthusiast", view };
+  const [site, exp, skillList, creds, proj] = await Promise.all(["site", "experience", "skills", "credentials", "projects"].map(loadContent));
+
+  const view = h("div", {}, hero(site), about(site), experience(exp.items), featuredProjects(proj.items), skills(skillList.items), await latestPosts(), credentials(creds));
+  return { title: `${site.name} — ${site.title}`, view };
 }

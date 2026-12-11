@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "name": "Cloud & Identity",
+      "items": "Microsoft Azure (AD, VMs, Backup, RBAC), Entra ID, Office 365 Admin, Exchange Online, Microsoft Intune"
+    },
+    {
+      "name": "Operating Systems",
+      "items": "Windows Server 2016/2019, Windows 10/11, macOS, iOS, Android"
+    },
+    {
+      "name": "Networking",
+      "items": "TCP/IP, DHCP, DNS, SD-WAN, VLANs, VNet, NSG, Routing & Switching, Firewall"
+    },
+    {
+      "name": "Virtualisation",
+      "items": "VMware ESXi 6.5, Hyper-V, Azure VMs, AVD"
+    },
+    {
+      "name": "Servers & Services",
+      "items": "Active Directory, Entra ID, DNS Server, File & Print Server, Exchange Server, IIS, Application Server"
+    },
+    {
+      "name": "Scripting",
+      "items": "PowerShell (automation, AD, M365), Bash basics"
+    },
+    {
+      "name": "ITSM & Tools",
+      "items": "ServiceNow, Jira, TeamViewer, Microsoft Teams, CxOne VoIP"
+    },
+    {
+      "name": "Security & Backup",
+      "items": "Windows Defender, Huntress, Microsoft Sentinel, Azure Backup, Veeam, NAS/SAN, MFA, Conditional Access, RBAC"
+    },
+    {
+      "name": "AI & Productivity",
+      "items": "Claude AI (agent & workflow automation, repetitive task scripting), ChatGPT, AI-assisted troubleshooting & documentation, Prompt Engineering"
+    },
+    {
+      "name": "Soft Skills",
+      "items": "Active Listening, Customer Service, Critical Thinking, Time Management, Team Collaboration"
+    }
+  ]
+}

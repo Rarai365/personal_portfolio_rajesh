@@ -2,9 +2,11 @@
  * footer.js — contact call-to-action rendered into <footer id="contact">.
  */
 import { h, mount } from "../utils/dom.js";
-import { profile } from "../data/profile.js";
-
-export function renderFooter(target) {
+/**
+ * @param {HTMLElement} target
+ * @param {Object} site - content/site.json
+ */
+export function renderFooter(target, site) {
   mount(
     target,
     h(
@@ -15,14 +17,14 @@ export function renderFooter(target) {
       h(
         "div",
         { class: "footer__links" },
-        h("a", { class: "link-arrow", href: `mailto:${profile.email}`, text: profile.email }),
-        h("a", { class: "link-arrow", href: profile.linkedin, target: "_blank", rel: "noopener noreferrer", text: "LinkedIn ↗" })
+        h("a", { class: "link-arrow", href: `mailto:${site.email}`, text: site.email }),
+        h("a", { class: "link-arrow", href: site.linkedin, target: "_blank", rel: "noopener noreferrer", text: "LinkedIn ↗" })
       ),
       h(
         "div",
         { class: "footer__legal" },
-        h("span", { text: `© ${new Date().getFullYear()} ${profile.name}` }),
-        h("span", { text: profile.location })
+        h("span", { text: `© ${new Date().getFullYear()} ${site.name}` }),
+        h("span", { text: site.location })
       )
     )
   );

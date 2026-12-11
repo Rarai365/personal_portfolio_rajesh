@@ -10,6 +10,7 @@ import { homePage } from "./pages/home.js";
 import { projectsPage } from "./pages/projects.js";
 import { blogPage, postPage } from "./pages/blog.js";
 import { notFoundPage } from "./pages/not-found.js";
+import { loadContent } from "./utils/content.js";
 
 const app = document.getElementById("app");
 
@@ -46,5 +47,9 @@ document.addEventListener("click", (event) => {
   document.getElementById(trigger.dataset.scroll)?.scrollIntoView({ behavior: "smooth" });
 });
 
-renderFooter(document.getElementById("contact"));
+// Footer needs the site details (email, LinkedIn…); the pages load their own content.
+loadContent("site")
+  .then((site) => renderFooter(document.getElementById("contact"), site))
+  .catch((err) => console.error(err));
+
 startRouter(routes, render);

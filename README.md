@@ -1,6 +1,8 @@
 # Rajesh Rai — Portfolio
 
-Personal portfolio, projects and blog. Plain JavaScript (ES modules), HTML and CSS — no framework, no build step.
+Personal portfolio, projects and blog. Plain JavaScript (ES modules), HTML and CSS — no framework.
+
+**Non-technical editing:** see [ADMIN-GUIDE.md](ADMIN-GUIDE.md). Content lives in `content/*.json` and `content/posts/*.md` and is edited at `/admin`.
 
 ## Run it
 
@@ -23,13 +25,13 @@ portfolio/
 │   └── components.css      Buttons, cards, tags, timeline, blog prose
 ├── js/
 │   ├── main.js             Entry point: routes + nav
-│   ├── data/               ← the content you edit
-│   │   ├── profile.js      Resume content (experience, skills, ...)
-│   │   └── projects.js     Projects list
 │   ├── pages/              One module per page (home, projects, blog, 404)
 │   ├── components/         Hero, sections, cards, footer
 │   └── utils/              DOM helper, router, markdown, formatting
-├── content/posts/          Blog posts (markdown) + generated index.json
+├── admin/                  No-code admin screen (index.html + config.yml forms)
+├── content/                ← the content you edit (via /admin)
+│   ├── site.json, experience.json, skills.json, credentials.json, projects.json
+│   └── posts/              Blog posts (markdown) + generated index.json
 └── scripts/                new-post.js, build-index.js
 ```
 
@@ -56,12 +58,12 @@ Markdown supported: `##`/`###` headings, **bold**, *italic*, `code`, links, list
 
 ## Add a project
 
-Open `js/data/projects.js`, copy an object, paste it at the top of the array, edit it. Set `featured: true` to also show it on the Home page.
+Use the admin screen, or edit `content/projects.json` directly. Set `featured` to true to show it on the Home page.
 
 ## Update resume content
 
-Everything on the Home page lives in `js/data/profile.js`.
+Home page text: `content/site.json`; jobs: `content/experience.json`; skills: `content/skills.json`; education & certificates: `content/credentials.json`.
 
 ## Deploy
 
-Any static host works (GitHub Pages, Netlify, Cloudflare Pages, Azure Static Web Apps). Upload the folder as is. Routing uses `#/` URLs so no rewrite rules are needed. Remember to run `npm run posts` before deploying.
+Any static host works (GitHub Pages, Netlify, Cloudflare Pages, Azure Static Web Apps). Upload the folder as is. Routing uses `#/` URLs so no rewrite rules are needed. On Vercel set Build Command to `npm run build` (regenerates the blog list) and Output Directory to `.`.

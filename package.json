@@ -1,13 +1,16 @@
 {
   "name": "rajesh-rai-portfolio",
   "version": "1.0.0",
-  "description": "Personal portfolio, projects and blog for Rajesh Rai — vanilla JavaScript, no build step.",
+  "description": "Personal portfolio, projects and blog for Rajesh Rai \u2014 vanilla JavaScript, no build step.",
   "type": "module",
   "private": true,
   "scripts": {
     "start": "node server.js",
+    "build": "node scripts/build-index.js",
     "posts": "node scripts/build-index.js",
     "new:post": "node scripts/new-post.js"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }

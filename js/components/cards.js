@@ -11,7 +11,7 @@ export function tagList(tags = []) {
 
 /**
  * Project card.
- * @param {import("../data/projects.js").projects[number]} project
+ * @param {{title: string, summary: string, tags?: string[], points?: string[], year?: string, link?: string}} project
  */
 export function projectCard(project) {
   return h(

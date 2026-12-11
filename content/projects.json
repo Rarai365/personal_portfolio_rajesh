@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "featured": true,
+      "year": "",
+      "points": [
+        "Built Virtual Networks, NSGs, VMs and Azure AD integration.",
+        "Automated provisioning with ARM templates, cutting manual setup time by ~60%.",
+        "Configured Azure Backup and tested recovery to validate RTO/RPO targets.",
+        "Applied RBAC across resource groups to enforce least privilege."
+      ],
+      "title": "Azure Infrastructure Deployment Lab",
+      "summary": "A multi-tier Azure environment built from scratch and automated with ARM templates.",
+      "tags": [
+        "Azure",
+        "ARM Templates",
+        "Networking",
+        "RBAC"
+      ]
+    },
+    {
+      "featured": true,
+      "year": "",
+      "points": [
+        "Migrated mailboxes, SharePoint data and Teams channels for 50+ users.",
+        "Enforced Conditional Access and MFA, removing legacy authentication.",
+        "Configured Defender for Endpoint and onboarded devices for threat visibility.",
+        "Implemented Intune compliance policies and Autopilot enrolment."
+      ],
+      "title": "Microsoft 365 Tenant Migration & Hardening",
+      "summary": "Tenant-to-tenant migration of 50+ users with a security baseline applied end to end.",
+      "tags": [
+        "Microsoft 365",
+        "Intune",
+        "Security",
+        "Exchange"
+      ]
+    }
+  ]
+}

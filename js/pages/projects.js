@@ -3,17 +3,18 @@
  */
 import { h } from "../utils/dom.js";
 import { projectCard } from "../components/cards.js";
-import { projects } from "../data/projects.js";
+import { loadContent } from "../utils/content.js";
 import { revealOnScroll } from "../utils/reveal.js";
 
-export function projectsPage() {
-  const tags = ["All", ...new Set(projects.flatMap((p) => p.tags))];
+export async function projectsPage() {
+  const { items: projects } = await loadContent("projects");
+  const tags = ["All", ...new Set(projects.flatMap((p) => p.tags ?? []))];
   const grid = h("div", { class: "card-grid" });
   const filters = h("div", { class: "filters", role: "group", "aria-label": "Filter projects by tag" });
 
   /** Render the grid for the selected tag and update button states. */
   function show(tag) {
-    const list = tag === "All" ? projects : projects.filter((p) => p.tags.includes(tag));
+    const list = tag === "All" ? projects : projects.filter((p) => (p.tags ?? []).includes(tag));
     grid.replaceChildren(...list.map(projectCard));
     for (const btn of filters.children) btn.setAttribute("aria-pressed", String(btn.textContent === tag));
     revealOnScroll(grid);

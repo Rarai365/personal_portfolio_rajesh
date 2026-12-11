@@ -1,0 +1,134 @@
+# ---------------------------------------------------------------------------
+# Admin screen configuration (Sveltia CMS).
+# Each "collection" below becomes a section in /admin with ready-made forms.
+# Saving in the admin commits the change to GitHub; Vercel then redeploys.
+# ---------------------------------------------------------------------------
+
+backend:
+  name: github
+  repo: Rarai365/personal_portfolio_rajesh
+  branch: master
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  # ---------------------------------------------------------------- Blog posts
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    folder: content/posts
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { name: tags, label: Tags, widget: list, hint: "Short topic words, e.g. azure, networking", field: { name: tag, label: Tag, widget: string } }
+      - { name: summary, label: Summary (shown on the blog list), widget: text }
+      - { name: body, label: Post, widget: markdown, hint: "Use Heading 2 / Heading 3 for sections." }
+
+  # ------------------------------------------------------------------ Projects
+  - name: projects
+    label: Projects
+    files:
+      - name: projects
+        label: All projects
+        file: content/projects.json
+        fields:
+          - label: Projects
+            name: items
+            widget: list
+            label_singular: Project
+            hint: "Newest first. Drag to reorder."
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: year, label: Year (optional), widget: string, required: false }
+              - { name: summary, label: Short description, widget: text }
+              - { name: tags, label: Tags (used for the filter buttons), widget: list, field: { name: tag, label: Tag, widget: string } }
+              - { name: points, label: Key points / outcomes, widget: list, required: false, field: { name: point, label: Point, widget: text } }
+              - { name: link, label: Link (optional, e.g. GitHub or write-up), widget: string, required: false }
+              - { name: featured, label: Show on the Home page, widget: boolean, default: false }
+
+  # ----------------------------------------------------------- Resume sections
+  - name: resume
+    label: Resume
+    files:
+      - name: experience
+        label: Work experience
+        file: content/experience.json
+        fields:
+          - label: Jobs
+            name: items
+            widget: list
+            label_singular: Job
+            hint: "Most recent first."
+            summary: "{{fields.role}} — {{fields.company}}"
+            fields:
+              - { name: role, label: Job title, widget: string }
+              - { name: company, label: Company, widget: string }
+              - { name: place, label: Location, widget: string }
+              - { name: period, label: Dates (e.g. Sept 2023 – Present), widget: string }
+              - { name: achievements, label: Key achievements, widget: list, field: { name: achievement, label: Achievement, widget: text } }
+              - { name: duties, label: Duties (hidden behind "Show duties"), widget: list, field: { name: duty, label: Duty, widget: text } }
+
+      - name: skills
+        label: Technical skills
+        file: content/skills.json
+        fields:
+          - label: Skill groups
+            name: items
+            widget: list
+            label_singular: Skill group
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Group name (e.g. Networking), widget: string }
+              - { name: items, label: Skills (comma separated), widget: text }
+
+      - name: credentials
+        label: Education & certifications
+        file: content/credentials.json
+        fields:
+          - label: Education
+            name: education
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Qualification, widget: string }
+              - { name: sub, label: Institution & date, widget: string }
+          - label: Certifications
+            name: certifications
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Certification, widget: string }
+              - { name: sub, label: Note (e.g. Microsoft, In progress), widget: string }
+
+  # ------------------------------------------------------------ Home page text
+  - name: settings
+    label: Home page & contact
+    files:
+      - name: site
+        label: Name, intro, about & contact
+        file: content/site.json
+        fields:
+          - { name: name, label: Full name, widget: string }
+          - { name: title, label: Title under your name, widget: string }
+          - { name: status, label: Status badge text, widget: string }
+          - { name: intro, label: Intro paragraph, widget: text }
+          - label: Quick facts
+            name: facts
+            widget: list
+            summary: "{{fields.label}}: {{fields.value}}"
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: value, label: Value, widget: string }
+          - { name: about_lead, label: About — headline sentence, widget: text }
+          - { name: about_body, label: About — paragraph, widget: text }
+          - { name: location, label: Location (footer), widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: linkedin, label: LinkedIn URL, widget: string }
