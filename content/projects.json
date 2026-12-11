@@ -1,40 +1,57 @@
 {
   "items": [
     {
-      "featured": true,
-      "year": "",
-      "points": [
-        "Built Virtual Networks, NSGs, VMs and Azure AD integration.",
-        "Automated provisioning with ARM templates, cutting manual setup time by ~60%.",
-        "Configured Azure Backup and tested recovery to validate RTO/RPO targets.",
-        "Applied RBAC across resource groups to enforce least privilege."
-      ],
       "title": "Azure Infrastructure Deployment Lab",
+      "year": "",
       "summary": "A multi-tier Azure environment built from scratch and automated with ARM templates.",
       "tags": [
         "Azure",
         "ARM Templates",
         "Networking",
         "RBAC"
-      ]
+      ],
+      "points": [
+        "Built Virtual Networks, NSGs, VMs and Azure AD integration.",
+        "Automated provisioning with ARM templates, cutting manual setup time by ~60%.",
+        "Configured Azure Backup and tested recovery to validate RTO/RPO targets.",
+        "Applied RBAC across resource groups to enforce least privilege."
+      ],
+      "link": "",
+      "featured": true
     },
     {
-      "featured": true,
-      "year": "",
-      "points": [
-        "Migrated mailboxes, SharePoint data and Teams channels for 50+ users.",
-        "Enforced Conditional Access and MFA, removing legacy authentication.",
-        "Configured Defender for Endpoint and onboarded devices for threat visibility.",
-        "Implemented Intune compliance policies and Autopilot enrolment."
-      ],
       "title": "Microsoft 365 Tenant Migration & Hardening",
+      "year": "",
       "summary": "Tenant-to-tenant migration of 50+ users with a security baseline applied end to end.",
       "tags": [
         "Microsoft 365",
         "Intune",
         "Security",
         "Exchange"
-      ]
+      ],
+      "points": [
+        "Migrated mailboxes, SharePoint data and Teams channels for 50+ users.",
+        "Enforced Conditional Access and MFA, removing legacy authentication.",
+        "Configured Defender for Endpoint and onboarded devices for threat visibility.",
+        "Implemented Intune compliance policies and Autopilot enrolment."
+      ],
+      "link": "",
+      "featured": true
+    },
+    {
+      "title": "Automated Digital Signage— PowerShell | Windows Task Scheduler | Network Drive | Windows",
+      "year": "",
+      "summary": "Built a PowerShell script to display company announcements in real time.",
+      "tags": [
+        "powershell",
+        "Windows task scheduler",
+        "Service Accounts"
+      ],
+      "points": [
+        "▸Developed and implemented PowerShell automation scripts to retrieve daily company news, announcements, and internal updates from a centralised network drive.\n▸Configured Windows Task Scheduler to execute scripts automatically every morning, eliminating the need for manual file retrieval and display.\n▸Automated the process of opening and displaying updated company communications on office screens, ensuring employees had access to the latest organisational updates.\n▸Improved operational efficiency by replacing manual, screen-by-screen content updates with a consistent and automated daily process."
+      ],
+      "link": "",
+      "featured": true
     }
   ]
 }
