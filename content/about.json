@@ -1,0 +1,62 @@
+{
+  "headline": "Who am I?",
+  "lead": "Tech enthusiast by day, explorer the rest of the time.",
+  "intro": "My work is in IT, but it's only one part of who I am. This page is my central spot for everything else: what I enjoy, where I go, what I make and how I think about life.",
+  "hobbies": [
+    {
+      "title": "Photography",
+      "description": "Capturing places and moments through the lens. My photos live on my photography website.",
+      "link": "https://www.rairajesh.com",
+      "link_label": "Visit my photography site"
+    },
+    {
+      "title": "Travel & vlogging",
+      "description": "Wherever I go, I film it. My travel vlogs are posted on YouTube.",
+      "link": "",
+      "link_label": "Watch on YouTube"
+    },
+    {
+      "title": "Hiking & camping",
+      "description": "Time outdoors is how I reset: trails, fresh air and a campsite.",
+      "link": "",
+      "link_label": ""
+    },
+    {
+      "title": "Soccer & football",
+      "description": "Playing it, watching it and talking about it.",
+      "link": "",
+      "link_label": ""
+    },
+    {
+      "title": "AI & tech tinkering",
+      "description": "Exploring how AI can make everyday work and learning faster.",
+      "link": "",
+      "link_label": ""
+    }
+  ],
+  "links_title": "Find me elsewhere",
+  "links": [
+    {
+      "label": "Raj Photography",
+      "description": "My photography portfolio",
+      "url": "https://www.rairajesh.com"
+    }
+  ],
+  "vlogs_title": "Latest vlogs",
+  "vlogs": [],
+  "thoughts_title": "How I think about life",
+  "thoughts": [
+    {
+      "title": "Keep learning",
+      "text": "There's always another layer to understand, in tech and in life. Curiosity beats comfort."
+    },
+    {
+      "title": "Go and see things",
+      "text": "Travel and time outdoors keep me grounded and give me perspective I can't get from a screen."
+    },
+    {
+      "title": "Share what you learn",
+      "text": "Writing, filming and photographing are how I turn experiences into something others can use."
+    }
+  ]
+}

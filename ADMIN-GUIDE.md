@@ -28,6 +28,8 @@ The token is saved in that browser only. If it expires, make a new one the same 
 | Add a technical skill | **Resume → Technical skills** | Open the group (e.g. Networking) and add to the comma-separated list, or **Add Skill group** → **Save** |
 | Update a job description | **Resume → Work experience** | Open the job, edit achievements/duties, add or remove lines → **Save** |
 | Add a certification | **Resume → Education & certifications** | **Add Certifications** → **Save** |
+| Add a hobby, a link (e.g. YouTube) or a thought on life | **About me page** | Open **About me**, add or edit an item in the matching list → **Save** |
+| Add a new travel vlog | **About me page** | Under **Vlogs** click **Add Vlog**, paste the YouTube video link and a title → **Save** (the thumbnail appears automatically) |
 | Change intro, about text, email, LinkedIn | **Home page & contact** | Edit and **Save** |
 
 ## What happens when you press Save?

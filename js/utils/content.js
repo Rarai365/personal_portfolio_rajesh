@@ -8,7 +8,7 @@ const cache = new Map();
 
 /**
  * Fetch (and cache) a JSON content file.
- * @param {"site"|"experience"|"skills"|"credentials"|"projects"} name
+ * @param {"site"|"experience"|"skills"|"credentials"|"projects"|"about"} name
  */
 export function loadContent(name) {
   if (!cache.has(name)) {

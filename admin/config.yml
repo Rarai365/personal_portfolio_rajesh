@@ -108,6 +108,59 @@ collections:
               - { name: title, label: Certification, widget: string }
               - { name: sub, label: Note (e.g. Microsoft, In progress), widget: string }
 
+  # ----------------------------------------------------------------- About me
+  - name: about_me
+    label: About me page
+    files:
+      - name: about
+        label: About me (hobbies, links, vlogs, thoughts)
+        file: content/about.json
+        fields:
+          - { name: headline, label: Page label, widget: string }
+          - { name: lead, label: Opening line, widget: text }
+          - { name: intro, label: Intro paragraph, widget: text }
+          - label: Hobbies
+            name: hobbies
+            widget: list
+            label_singular: Hobby
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Hobby, widget: string }
+              - { name: description, label: Description, widget: text }
+              - { name: link, label: Link (optional, e.g. your YouTube channel), widget: string, required: false }
+              - { name: link_label, label: Link text (e.g. Watch on YouTube), widget: string, required: false }
+          - { name: links_title, label: Heading for the links section, widget: string }
+          - label: Links to my other sites
+            name: links
+            widget: list
+            label_singular: Link
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: Name (e.g. YouTube), widget: string }
+              - { name: description, label: Short description, widget: string }
+              - { name: url, label: Web address (starts with https://), widget: string }
+          - { name: vlogs_title, label: Heading for the vlogs section, widget: string }
+          - label: Vlogs
+            name: vlogs
+            widget: list
+            label_singular: Vlog
+            hint: "Paste a YouTube video link and a thumbnail appears automatically. Newest first."
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Vlog title, widget: string }
+              - { name: url, label: YouTube video link, widget: string }
+              - { name: place, label: Place / trip (optional), widget: string, required: false }
+              - { name: note, label: Short note (optional), widget: text, required: false }
+          - { name: thoughts_title, label: Heading for the thoughts section, widget: string }
+          - label: My thoughts on life
+            name: thoughts
+            widget: list
+            label_singular: Thought
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Thought (short title), widget: string }
+              - { name: text, label: What I think, widget: text }
+
   # ------------------------------------------------------------ Home page text
   - name: settings
     label: Home page & contact
