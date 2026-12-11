@@ -1,10 +1,7 @@
 {
   "name": "Rajesh Rai",
-  "title": "Tech Enthusiast",
+  "title": "System Engineer",
   "status": "Open to Cloud & Systems Engineer roles",
-  "location": "Sydney, Australia",
-  "email": "Rajeshbantawarai90@gmail.com",
-  "linkedin": "https://www.linkedin.com/in/rajesh-rai90",
   "intro": "IT support specialist working across Microsoft 365, Azure, Intune and networking in enterprise environments — building towards cloud and systems engineering.",
   "facts": [
     {
@@ -21,5 +18,8 @@
     }
   ],
   "about_lead": "Hands-on, solutions-focused, and always learning the next layer of the stack.",
-  "about_body": "IT Support Specialist with 3+ years of experience in enterprise IT environments, providing L2 support across Microsoft 365, Azure, Intune, endpoints and network infrastructure. Skilled in troubleshooting, on-site support, network operations and technical documentation. Developing expertise in cloud and networking to progress into a Systems/Network or Cloud Engineer role."
+  "about_body": "IT Support Specialist with 3+ years of experience in enterprise IT environments, providing L2 support across Microsoft 365, Azure, Intune, endpoints and network infrastructure. Skilled in troubleshooting, on-site support, network operations and technical documentation. Developing expertise in cloud and networking to progress into a Systems/Network or Cloud Engineer role.",
+  "location": "Sydney, Australia",
+  "email": "Rajeshbantawarai90@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/rajesh-rai90"
 }
